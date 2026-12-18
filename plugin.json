@@ -1,0 +1,17 @@
+{
+  "name": "xnk-incoterms-2020-cost-risk",
+  "displayName": "Áp dụng Incoterms 2020 phân định chi phí, bảo hiểm và chuyển giao rủi ro",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/xnk-incoterms-2020-cost-risk",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Áp dụng Incoterms 2020 phân định chi phí, bảo hiểm và chuyển giao rủi ro - Tư vấn lựa chọn điều kiện thương mại quốc tế Incoterms 2020 | AI Skill Xuất nhập khẩu & Hải quan",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill xnk-incoterms-2020-cost-risk cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho xnk-incoterms-2020-cost-risk"
+  ]
+}
